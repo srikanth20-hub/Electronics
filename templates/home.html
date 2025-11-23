@@ -1,0 +1,284 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            text-align: center;
+            background-color: rgb(138, 210, 116); 
+        }
+        nav {
+            width: 100%;
+            padding: 20px;
+            background-color: #111;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo h2 {
+            margin: 0;
+        }
+        .links a {
+            margin: 0 10px;
+            text-decoration: none;
+        }
+        .btn {
+            box-shadow: 3px 3px 2px white;
+            border-radius: 5px;
+            background: transparent;
+            color: white;
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 6px 10px;
+            cursor: pointer;
+        }
+        #head {
+            color: red;
+            text-align: left;
+           
+            text-decoration: underline;
+        }
+        
+        .nav-logo-img {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+        }
+
+       
+        .content p {
+            max-width: 800px;
+            margin: 20px auto;
+            font-size: 18px;
+            line-height: 1.6;
+            color: #333;
+            text-align: left;
+        }
+        /* #main{
+            width: 102.5%;
+            height: 70%;
+            justify-content: space-between;
+            position: relative;
+
+        } */
+        #E1{
+           float: left;
+           /* display: block; */
+           margin-right: 20px;
+           width: 20%;
+           border-bottom-left-radius: 40%;
+           display: flex;
+           align-items: flex-start;
+           gap: 20px;
+        }
+        /* #main1{
+            width: 100%;
+            height: 100%;
+            background-repeat: no-repeat;
+            display: block;
+            justify-content: space-between;
+        } */
+         #hero{
+            background-image: url(../static/images/ELectronic_headPhoneimg.jpg);  
+            height: 100vh;
+            width: 100.5vw;  
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-shadow: 2px 2px 10px black;
+            font-family: Arial, Helvetica, sans-serif;
+            background-size: cover;
+            background-position: center;
+            animation: zoom 1s infinite alternate;
+            background-color: rgba(0,0,0,0.4);  
+            background-blend-mode: multiply;   
+         }
+         #hero1{
+            color: lime;
+            text-shadow: 5px 5px gray;
+            width: 50%;
+            height: 30%;
+            font-size: 5rem; 
+            font-weight: bold;
+            text-align: left;
+         }
+
+         #hero1 {
+            font-size: 5rem;
+            color: green;
+            text-shadow: 5px 5px 10px gray;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 3px solid white;
+            animation: typing 4s steps(30) forwards, blink .7s infinite;
+            font-family: 'Montserrat', sans-serif;
+
+}
+
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+            
+}
+
+        @keyframes blink {
+            50% { border-color: transparent }
+}
+
+         #hero::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            /* height: 50px; */
+            background: linear-gradient(transparent, white); 
+         }
+         @keyframes zoom {
+            0% { background-size: 100%; }
+            100% { background-size: 115%; }
+}
+        
+
+img {
+    width: 500px;   
+    transition: 1s;
+}
+
+img:hover {
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0% { transform: translateX(5); }
+    25% { transform: translateX(-10px); }
+    50% { transform: translateX(10px); }
+    75% { transform: translateX(-10px); }
+    100% { transform: translateX(5); }
+}
+#search{
+    color: wheat;
+    background-color: black;
+    border-radius: 2px;
+    /* box-shadow: 3px 3px wheat; */
+}
+
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <h2 style="color:red">ECOMMERCE</h2>
+        </div>
+
+        <!-- <input type="text" placeholder="search" > -->
+         <button id="search">search 
+            <input type="text" name="buttton" placeholder="search" >
+         </button>
+
+        <div class="links">
+            <a href="http://127.0.0.1:8000/"><button class="btn">Home</button></a>
+            <a href="https://www.verical.com/?utm_source=bing&utm_source=bing&utm_source=bing&utm_medium=cpc&utm_medium=cpc&utm_medium=cpc&utm_campaign=b-ppc-apac_in-brand-keywords-english-en-usd-remarketing&utm_campaign=brand_b-ppc-apac_in-brand-kw-en-usd_q1_2025&utm_campaign=b-ppc-apac_in-brand-kw-en-usd&utm_term=verical%2520electronics&utm_term=verical%20electronics&utm_content=brand-remarketing_all%2520pages-acq-broad&utm_content=apac_en&gclid=5fc089bd44971554ce66e09c271452c3&gclsrc=3p.ds&msclkid=5fc089bd44971554ce66e09c271452c3"><button class="btn">Electronics</button></a>
+            <a href="https://www.udemy.com/course/crash-course-electronics-and-pcb-design/?utm_source=bing&utm_medium=udemyads&utm_campaign=BG-Search_DSA_Beta_Prof_la.EN_cc.India&campaigntype=Search&portfolio=Bing-India&language=EN&product=Course&test=&audience=DSA&topic=&priority=Beta&utm_content=deal4584&utm_term=_._ag_1313918783725105_._ad__._kw_Design+en_._de_c_._dm__._pl__._ti_dat-2333919589018150%3Aloc-90_._li_157375_._pd__._&matchtype=b&msclkid=a129b6f3b536103c1247dfd2d6d6ae6a&couponCode=CP251118BG1"><button class="btn">About</button></a>
+        </div>
+
+        
+        
+        <img class="nav-logo-img" src="../static/images/sunn.png" alt="Logo">
+    </nav>
+
+    <div class="content">
+
+       
+
+        <div id="hero">
+            <h1 id="hero1">ELECTRONICS HOME</h1>
+        </div>
+
+        <h1 id="head">Electronics</h1>
+        <p>
+        <img id="E1" src="../static/images/ElEtronic.jpg" alt="">
+        Electronics products are devices that run on electrical energy and use modern technologies.
+        They include circuits, chips, and sensors that help the device perform different functions.
+        These gadgets are designed to make everyday tasks easier, faster, and more convenient.
+        They support communication, entertainment, home appliances, and smart living.
+        Explore a wide range of high-quality electronic items that bring comfort and innovation to your daily life.
+        </p>
+<br>
+
+
+    <h1 id="head">Computers</h1>
+    <p>
+        <img id="E1" src="../static/images/Computers.jpg" alt="">
+        A computer is a programmable electronic device that can store, retrieve, and process data. 
+        It helps us perform different tasks such as typing documents, browsing the internet, creating software, 
+        watching videos, and playing games. Computers work faster and more accurately than humans in many tasks.
+        A computer is an electronic machine that receives data, stores it, processes it, and gives useful information. 
+        It can perform tasks very fast, accurately, and can be used for work, study, gaming, communication, and many more activities.
+        </p>
+<br>
+ 
+<h1 id="head">Mouse</h1>
+<p>
+    <img id="E1" src="../static/images/mouse.avif" alt="">
+        A mouse is an input device used to control the cursor on a computer screen. By moving the mouse on a surface, 
+        the pointer moves in the same direction. It allows users to click, drag, scroll, and perform various tasks quickly.
+         Modern mice can be wired or wireless and may include extra buttons for better control.
+        </p>
+
+        <h1 id="head">Keyboard</h1>
+        <p>
+            <img id="E1" src="../static/images/keyboard.jpg" alt="">
+         A keyboard is an essential input device used to enter text, numbers, commands, and other data into a computer.
+         It consists of multiple keys arranged in different sections such as alphanumeric keys, function keys, 
+         navigation keys, and special control keys. Keyboards can be wired or wireless and are used for typing, programming, 
+         gaming, and general computer operations.
+        </p>
+
+        <h1 id="head">Mobiles</h1>
+        <p>
+            <img id="E1" src="../static/images/mobiles.avif" alt="">
+            A mobile phone is a compact, portable electronic device used for communication and multimedia. It allows users to make calls, 
+            send text messages, browse the web, take photos, watch videos, play games, and use different applications. Modern mobile phones,
+             called smartphones, include touchscreens, cameras, sensors, and internet connectivity, making them powerful tools for daily tasks and entertainment.
+        </p>
+        <br><br>
+
+        <h1 id="head">Earphones</h1>
+        <p>
+           <img id="E1" src="../static/images/ELectronic_headPhoneimg.jpg" alt="">
+           Earphones are lightweight audio devices designed to fit inside or just outside the ears. They are used to listen to music,
+           watch videos, attend calls, or enjoy audio privately without disturbing others. Earphones can be wired or wireless, and
+        modern versions often include features like noise cancellation, built-in microphones, and touch controls.
+        </p>
+        <h1 id="head">Smart Watch</h1>
+        <p>
+            <img id="E1" src="../static/images/smart watch.jpg" alt="">
+            A smartwatch is an advanced wearable device worn on the wrist that offers multiple smart features beyond just showing time. 
+            It connects with your smartphone to display notifications, calls, messages, and app alerts. Smartwatches also include health 
+            and fitness tracking features such as step counting, heart rate monitoring, sleep analysis, workout modes, and GPS navigation. 
+            They make daily tasks easier and help users stay updated and active.
+        </p>
+        <h1 id="head">Camera</h1>
+        <p>
+            <img id="E1" src="../static/images/camera.webp" alt="">
+            A camera is an electronic device that captures still images or moving videos by focusing light through a lens onto a sensor. 
+            Cameras come in many types such as digital cameras, DSLR cameras, action cameras, and smartphone cameras. They are used for photography, 
+            videography, documenting events, creating content, and preserving memories. Modern cameras offer features like autofocus, zoom, high resolution, 
+            and special shooting modes for better image quality.
+        </p>
+
+    </div>
+
+
+    {% block content %}
+    {% endblock content %}
+</body>
+</html>
